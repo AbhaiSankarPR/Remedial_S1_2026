@@ -22,7 +22,7 @@ a %= 3
 print("a %= 3 : ", a)
 
 # Exponent Assignment
-a **= 2
+a **= 2 
 print("a **= 2 : ", a)
 
 # Floor Division Assignment

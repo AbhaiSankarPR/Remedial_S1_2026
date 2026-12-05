@@ -12,4 +12,4 @@ else:
     charge = charge        # Standard base charge
 
 print("Calculated Charge:", charge)
-print("-" * 35)
+print("+" * 35)

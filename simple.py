@@ -1,0 +1,9 @@
+name="abcdefghijklmnopqrstuvwxyz"
+print(name)
+print(len(name))
+print(name[-26:5][::-1])
+print(name[:10])
+print(name[10:])
+print(name[::2])
+print(name[-3:])
+print(name[:-3])

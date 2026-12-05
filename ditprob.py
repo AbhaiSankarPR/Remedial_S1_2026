@@ -6,3 +6,4 @@ for val in number:
     else:
         freq[val]=1
 print(freq)
+
